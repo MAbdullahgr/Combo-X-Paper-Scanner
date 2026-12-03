@@ -1,4 +1,7 @@
 first_seen_utc,entry_candle_utc,strategy,coin,side,status
+2026-12-03T15:38:27.419Z,2026-12-03T12:00:00.000Z,TK short,SOLUSDT,short,"SKIPPED: coin already in a position"
+2026-12-03T15:38:27.419Z,2026-12-03T12:00:00.000Z,TK short,UNIUSDT,short,"SKIPPED: coin already in a position"
+2026-12-03T15:38:27.419Z,2026-12-03T12:00:00.000Z,TK short,BNBUSDT,short,"SKIPPED: coin already in a position"
 2026-12-02T12:53:52.767Z,2026-12-02T12:00:00.000Z,TK short,XRPUSDT,short,"SKIPPED: coin already in a position"
 2026-12-02T12:53:52.767Z,2026-12-02T00:00:00.000Z,TK short,BTCUSDT,short,"SKIPPED: coin already in a position"
 2026-11-28T12:10:01.594Z,2026-11-28T12:00:00.000Z,TK short,ETHUSDT,short,"TAKEN"
